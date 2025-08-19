@@ -1,0 +1,15 @@
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\bin\Debug\net6.0\CoffeeMaker.exe
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\bin\Debug\net6.0\CoffeeMaker.deps.json
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\bin\Debug\net6.0\CoffeeMaker.runtimeconfig.json
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\bin\Debug\net6.0\CoffeeMaker.dll
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\bin\Debug\net6.0\CoffeeMaker.pdb
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\CoffeeMaker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\CoffeeMaker.AssemblyInfoInputs.cache
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\CoffeeMaker.AssemblyInfo.cs
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\CoffeeMaker.csproj.CoreCompileInputs.cache
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\CoffeeMaker.sourcelink.json
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\CoffeeMaker.dll
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\refint\CoffeeMaker.dll
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\CoffeeMaker.pdb
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\CoffeeMaker.genruntimeconfig.cache
+C:\Users\Ramzi\Desktop\cofe\CoffeeMaker\obj\Debug\net6.0\ref\CoffeeMaker.dll
